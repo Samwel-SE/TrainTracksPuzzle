@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <h1> Train Tracks Puzzle Game</h1>
+    <br>
+    <br>
+
+    <div class="puzzleCreationBox">
+        <label for="columns">Enter Number of Columns:</label>
+        <input min = 4 max = 9 type="number" id="totalColumns" name="columns"> 
+        
+        <br>
+        
+        <label for="rows">Enter Number of Rows:<label>
+        <input min = 4 max = 9 type="number" id="totalRows" name="rows">
+        
+        <br>
+
+        <button button="submit" id="generatePuzzleButton">Generate Puzzle</button>
+    </div>
+    
+    <br>
+    <br>
+    
+    <div id="puzzleBox" class="puzzleBox">
+    </div>
+
+    <div id="buttonBox">
+        <h3>Track Pieces</h3>
+        <button id="horizontalTrackButton">HT</button>
+        <button id="verticalTrackButton">VT</button>
+        
+        <button id="topToRightTrack">TtR</button>
+        <button id="topToLeftTrack">TtL</button>
+
+        <button id="bottomToRightTrack">BtR</button>
+        <button id="bottomToLeftTrack">Btl</button>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
