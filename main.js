@@ -4,11 +4,16 @@
 
 const generatePuzzleButton = document.getElementById("generatePuzzleButton");
 
-const horizontalTrackButton = document.getElementById("horizontalTrackButton");
-const verticaltrackButton = document.getElementById("verticalTrackButton");
+const horizontalTrack = document.getElementById("horizontalTrack");
+const verticalTrack = document.getElementById("verticalTrack");
 
+const topToRight = document.getElementById("topToRight");
+const topToLeft = document.getElementById("topToLeft");
 
+const bottomToRight = document.getElementById("bottomToRight");
+const bottomToLeft = document.getElementById("bottomToLeft");
 
+const xInCell = document.getElementById("xInCell");
 
 
 generatePuzzleButton.addEventListener("click", () => {
